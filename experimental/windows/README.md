@@ -6,7 +6,9 @@ will run Windows Server Core, and are not running Linux containers on Windows.
 Dockefiles in the following directories are used for various purposes:
 
 - ace-basic can run the product server, including all files except the toolkit.
+- ace-mqclient adds an MQ client to the ace-basic image.
 - ace-sample contains a sample BAR file and Dockerfiles for building runnable images to serve HTTP clients.
+
 
 ## Docker Engine versus Docker Desktop
 
